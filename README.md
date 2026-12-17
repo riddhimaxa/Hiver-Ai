@@ -1,4 +1,4 @@
-# Hiver SDE Intern Take-Home — AI Customer Support Agent (AmazonHelp)
+# Hiver AI Customer Support Agent 
 
 An end-to-end, RAG-powered Customer Support AI Agent built for `@AmazonHelp` Twitter customer support interactions.
 
